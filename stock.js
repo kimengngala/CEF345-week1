@@ -34,3 +34,6 @@ function lowStockReport() {
 
 stockReport();
 lowStockReport();
+function profitPerUnit(p) {
+  return p.sellingPrice - p.costPrice;
+}
