@@ -2,7 +2,7 @@
 const products = [
   {
     name: "Paracetamol",
-    qty: 4,
+    qty: 6,
     minQty: 5,
     costPrice: 500,
     sellingPrice: 700
