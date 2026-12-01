@@ -1,0 +1,12 @@
+@base = http://localhost:3000/api
+@token = paste-token-from-login-here
+
+### Log in as owner
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{ "phone": "670000000", "password": "demo-owner" }
+
+### List low-stock products
+GET {{base}}/products?low=true
+Authorization: Bearer {{token}}
